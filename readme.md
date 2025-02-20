@@ -2,4 +2,4 @@
 
 ## Contributors
 - Tutorial Author: Andrew Bainbridge-Smith
-- Lead Developer: -
+- Lead Developer: - William Hui Chang
