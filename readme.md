@@ -9,3 +9,6 @@
 -       the description of the data
 -       the explanation of the program behaviour with user inputs and outputs
 -       your ideas about future features and analysis
+
+# related questions
+- type "updated readme file" when committing is really annoying though
