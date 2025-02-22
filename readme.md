@@ -5,8 +5,8 @@
 - Lead Developer: William Hui Chang
 
 ```md
-Git
-what is Git
+## Git
+### what is Git
 (pass)
 ```
 
