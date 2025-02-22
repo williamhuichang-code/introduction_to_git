@@ -16,12 +16,13 @@
     - the course site
         - where your assignment will be marked, and 
         - the feedback will be provided
-
+```md
 ## recommended structure for "readme.md"
 - 1. Initial Program Behaviour: 
 - 2. Dependencies: 
 - 3. How to Run: 
 - 4. Future Development: 
 
-### <span style="color:red">related questions</span>
+```diff
+### related questions
 - type "updated readme file" when committing is really annoying though
