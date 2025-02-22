@@ -24,5 +24,9 @@
 - 4. Future Development: 
 
 ```md
-### related questions
+## related questions
 - type "updated readme file" when committing is really annoying though
+
+
+## what is a commit message
+- 
