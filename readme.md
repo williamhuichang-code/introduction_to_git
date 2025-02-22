@@ -5,11 +5,12 @@
 - Lead Developer: William Hui Chang
 
 ```md
-## Git
-### what is Git
-- (pass)
+Git
+what is Git
+(pass)
+```
 
-
+```md
 ## Commit Message
 ### what is a commit message
 - (pass)
@@ -25,8 +26,9 @@
     - being descriptive
     - of appropriate length
     - does not require being chunked further
+```
 
-
+```md
 ## readme.md
 ### what is .md file
 - (pass)
@@ -51,9 +53,10 @@
                         - warn the user if no records found
                         - create bar chart representation of monthly rainfall
                         - add Select all stations option
+```
 
-
+```md
 ## others
 - (pass)
-
+```
 
