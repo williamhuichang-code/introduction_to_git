@@ -23,5 +23,5 @@
 - 3. How to Run: 
 - 4. Future Development: 
 
-### related questions
+### <span style="color:red">related questions</span>
 - type "updated readme file" when committing is really annoying though
