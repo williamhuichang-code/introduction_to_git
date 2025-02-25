@@ -7,3 +7,8 @@ Part of an exercise teaching basic use of Git
 """
 
 print ("Hello World!")
+
+
+print('whats your name?')
+guest_name = input()
+print(f'User name is {guest_name}')
